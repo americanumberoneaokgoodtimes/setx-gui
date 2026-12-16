@@ -1,6 +1,5 @@
-- build.bat
-- CHANGELOG.md
-- README.md
-- setx-tui.py
-- setx-tui.bat
-- setx-tui.spec
+/*
+!setx-*
+!README.md
+!CHANGELOG.md
+!build.bat
