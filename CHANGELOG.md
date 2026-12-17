@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.1] - 2026-12-16
 
 ### Added
 - `build.bat`: compiles `setx-tui.py` into a standalone `dist\setx-tui.exe` using PyInstaller (`--onefile --console`, bundles `rich`). Installs PyInstaller automatically if missing.
